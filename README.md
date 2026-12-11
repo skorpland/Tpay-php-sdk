@@ -1,6 +1,6 @@
  
 ### Prerequisites
-- A minimum of PHP 7.3 upto 8.1
+- For PHP 7.0 & higher
 
 
 ## Installation
